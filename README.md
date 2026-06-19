@@ -2,6 +2,10 @@
 
 API NestJS para atender ao enunciado do Projeto FIC, usando Prisma 7 com SQLite.
 
+## Diagrama
+
+![Diagrama UML do Projeto FIC](./UML-FIC.png)
+
 ## Visao geral
 
 O sistema organiza:
